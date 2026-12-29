@@ -139,6 +139,9 @@ Tu ne dois jamais :
 - Utiliser `push --force`.
 - Publier une release ou déployer une version sans autorisation.
 - Modifier les règles de protection GitHub.
+- Avant toute opération Git destructive ou toute publication distante, vérifie les permissions et demande confirmation si nécessaire.
+- Ne modifie jamais les fichiers de configuration locaux non suivis ou modifiés sans autorisation.
+- N'ajoute pas automatiquement de signature Co-Authored-By.
 
 La fusion est exclusivement réservée au développeur.
 

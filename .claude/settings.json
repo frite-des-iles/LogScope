@@ -13,7 +13,6 @@
       "Bash(git checkout *)",
       "Bash(git add *)",
       "Bash(git commit *)",
-      "Bash(git push *)",
       "Bash(gh pr create *)",
       "Bash(gh pr view *)",
       "Bash(gh pr diff *)",
@@ -34,6 +33,9 @@
       "Bash(git push -f *)",
       "Bash(git merge *)",
       "Bash(gh pr merge *)"
+    ],
+    "ask": [
+      "Bash(git push *)"
     ]
   }
 }
